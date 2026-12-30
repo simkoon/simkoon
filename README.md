@@ -43,10 +43,8 @@
 
 ## 주로 쓰는 것
 
-| | |
-|---|---|
-| 장비, 데스크톱 | C#, WPF, WCF, Visual C++ |
-| 웹, 데스크톱 앱 | TypeScript, React, Angular, Electron, Node.js |
-| 분석, 개인 프로젝트 | Python, Rust |
+- 장비 소프트웨어: C#, WPF, WCF, Visual C++
+- 웹과 데스크톱 앱: TypeScript, React, Angular, Electron, Node.js
+- 분석과 개인 프로젝트: Python, Rust
 
 개인 프로젝트는 AI 코딩 에이전트와 함께 만들고 있습니다.
